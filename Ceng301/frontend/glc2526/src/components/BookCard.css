@@ -1,0 +1,120 @@
+.book-card {
+    background: rgba(20, 10, 5, 0.4);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s;
+    height: 100%;
+
+
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+}
+
+.card-image-container {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    position: relative;
+
+    background-color: transparent;
+}
+
+.book-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    padding: 10px;
+
+}
+
+.card-info {
+    padding: 5px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-title {
+
+    font-size: 1rem;
+
+}
+
+.book-author {
+    font-size: 0.9rem;
+    color: #d4af37;
+    margin-bottom: 10px;
+    flex-shrink: 0;
+}
+
+.book-meta {
+    margin-bottom: 10px;
+}
+
+.book-genre {
+    font-size: 0.8rem;
+    color: #aaa;
+    background: #331a0a;
+    padding: 3px 6px;
+    border-radius: 3px;
+    margin-top: 5px;
+    display: inline-block;
+}
+
+
+.card-info button {
+
+    margin-top: auto;
+    flex-shrink: 0;
+
+}
+
+.btn-rent-card {
+    display: block;
+    width: 50%;
+    padding: 10px 0;
+    margin-top: 10px;
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.85rem;
+}
+
+.btn-rent-card.available {
+    background: linear-gradient(45deg, #d4af37, #b8860b);
+    color: #1a0f0a;
+    box-shadow: 0 4px 8px rgba(212, 175, 55, 0.4);
+}
+
+.btn-rent-card.available:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 10px rgba(212, 175, 55, 0.6);
+}
+
+.btn-rent-card.rented {
+    background-color: #3498db;
+    color: white;
+    cursor: default;
+    opacity: 0.8;
+}
+
+.btn-rent-card.disabled {
+    background-color: #3a322c;
+    color: #999;
+    cursor: not-allowed;
+    opacity: 0.6;
+    box-shadow: none;
+}

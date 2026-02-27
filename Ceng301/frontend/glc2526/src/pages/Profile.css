@@ -1,0 +1,447 @@
+/* src/pages/Profile.css */
+
+/* GENEL KONTEYNER */
+.profile-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    /* App.css ile uyumlu */
+    color: var(--yazi);
+    padding: 20px;
+}
+
+/* MESSAGE BOX */
+.msg-box {
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    animation: slideIn 0.3s ease;
+}
+
+.msg-box.success {
+    background: rgba(46, 204, 113, 0.2);
+    border: 1px solid #2ecc71;
+    color: #2ecc71;
+}
+
+.msg-box.error {
+    background: rgba(231, 76, 60, 0.2);
+    border: 1px solid #e74c3c;
+    color: #e74c3c;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- HEADER KARTI (Büyücü Kimliği) --- */
+.profile-header-card {
+    background: rgba(20, 10, 5, 0.6);
+    /* Arka planı biraz gösteren koyu kahve */
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    /* Silik Altın */
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Avatar Yuvarlağı */
+.avatar-circle {
+    width: 90px;
+    height: 90px;
+    background: var(--ana-renk);
+    /* Koyu Kahve */
+    color: var(--altin);
+    /* Altın Harf */
+    font-size: 40px;
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: 2px solid var(--altin);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+}
+
+.header-left h2 {
+    margin: 0;
+    color: var(--altin);
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+.email-text {
+    color: #a89f91;
+    /* Sönük krem */
+    margin: 5px 0 0;
+    font-style: italic;
+}
+
+/* Sağ Taraf: Bilgiler */
+.header-right {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+    border-left: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.info-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.2);
+}
+
+.info-group label {
+    font-weight: bold;
+    color: var(--altin);
+    width: 80px;
+}
+
+.info-group span {
+    flex: 1;
+    text-align: right;
+    color: var(--yazi);
+}
+
+/* Düzenleme Inputları */
+.edit-input {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid var(--altin);
+    color: var(--yazi);
+    padding: 5px 10px;
+    border-radius: 4px;
+    width: 100%;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+/* Butonlar */
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-edit,
+.btn-save {
+    background: var(--altin);
+    color: var(--ana-renk);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: 'Cinzel', serif;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+}
+
+.btn-cancel {
+    background: transparent;
+    border: 1px solid var(--altin);
+    color: var(--yazi);
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Cinzel', serif;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+.btn-edit:hover,
+.btn-save:hover {
+    background: #e5c15d;
+    /* Daha açık altın */
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-cancel:hover {
+    background: rgba(212, 175, 55, 0.1);
+}
+
+/* Divider */
+.divider {
+    border: none;
+    border-top: 2px solid rgba(212, 175, 55, 0.2);
+    margin: 50px 0;
+}
+
+/* --- KİTAP GRID SİSTEMİ --- */
+.section-title {
+    color: var(--altin);
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    margin: 40px 0 20px 0;
+    border-bottom: 2px solid rgba(212, 175, 55, 0.2);
+    padding-bottom: 10px;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.book-card {
+    background: rgba(20, 10, 5, 0.8);
+    /* Kart Arka Planı */
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 6px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--altin);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.15);
+}
+
+.card-img-container {
+    height: 320px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.card-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.category-badge {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: var(--ana-renk);
+    color: var(--altin);
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border: 1px solid var(--altin);
+    border-radius: 4px;
+}
+
+.card-body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-body h4 {
+    margin: 0 0 5px;
+    color: var(--yazi);
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+}
+
+.author {
+    color: #a89f91;
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Tarih Kutusu */
+.date-info {
+    font-size: 0.8rem;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    color: #d1ccc0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.text-red {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.return-date {
+    font-size: 0.85rem;
+    color: #a89f91;
+    margin-bottom: 10px;
+}
+
+/* İade Butonu */
+.btn-return {
+    margin-top: auto;
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: 'Cinzel', serif;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+}
+
+.btn-return:hover {
+    background: #e74c3c;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Geçmiş Kitaplar (Read History) */
+.history-grid .book-card {
+    opacity: 0.7;
+    filter: sepia(40%);
+    /* Eski kitap havası */
+}
+
+.history-grid .book-card:hover {
+    opacity: 1;
+    filter: sepia(0%);
+}
+
+.status-badge {
+    text-align: center;
+    color: #2ecc71;
+    border: 1px solid #2ecc71;
+    background: rgba(46, 204, 113, 0.1);
+    padding: 5px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    margin-top: auto;
+}
+
+/* Boş Durum */
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px dashed var(--altin);
+    border-radius: 8px;
+    color: #a89f91;
+}
+
+.empty-state p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.empty-state button {
+    margin-top: 15px;
+    background: var(--altin);
+    color: var(--ana-renk);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: 'Cinzel', serif;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.empty-state button:hover {
+    background: #e5c15d;
+    transform: translateY(-2px);
+}
+
+.empty-text {
+    color: #a89f91;
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Loading Screen */
+.loading-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    color: var(--altin);
+    font-family: 'Cinzel', serif;
+}
+
+.loading-screen p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.loading-screen button {
+    background: var(--altin);
+    color: var(--ana-renk);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: 'Cinzel', serif;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+    .profile-header-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .header-left {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-right {
+        border-left: none;
+        border-top: 1px solid rgba(212, 175, 55, 0.2);
+        width: 100%;
+        margin-top: 20px;
+        padding-top: 20px;
+        padding-left: 0;
+    }
+
+    .books-grid {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 20px;
+    }
+
+    .action-buttons {
+        justify-content: center;
+    }
+}
