@@ -1,0 +1,294 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.4, pluggy-1.7.0 -- /usr/local/bin/python
+rootdir: /tests
+configfile: pytest.ini
+plugins: anyio-3.7.1, cov-6.0.0
+collecting ... collected 229 items
+
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[GET /users/-girissiz] PASSED [  0%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[GET /users/-user] PASSED [  0%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[GET /users/-admin] PASSED [  1%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[GET /rentals/all-girissiz] PASSED [  1%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[GET /rentals/all-user] PASSED [  2%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[GET /rentals/all-admin] PASSED [  2%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /authors-girissiz] PASSED [  3%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /authors-user] PASSED [  3%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /authors-admin] PASSED [  3%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /categories-girissiz] PASSED [  4%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /categories-user] PASSED [  4%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /categories-admin] PASSED [  5%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /books/-girissiz] PASSED [  5%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /books/-user] PASSED [  6%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[POST /books/-admin] PASSED [  6%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /authors/{author}-girissiz] PASSED [  6%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /authors/{author}-user] PASSED [  7%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /authors/{author}-admin] PASSED [  7%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /categories/{category}-girissiz] PASSED [  8%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /categories/{category}-user] PASSED [  8%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /categories/{category}-admin] PASSED [  9%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /books/1-girissiz] PASSED [  9%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /books/1-user] PASSED [ 10%]
+../tests/integration/test_access_control.py::test_IT33_yonetici_islemleri[DELETE /books/1-admin] PASSED [ 10%]
+../tests/integration/test_access_control.py::test_IT34_uye_sayfalari_giris_ister[/users/me] PASSED [ 10%]
+../tests/integration/test_access_control.py::test_IT34_uye_sayfalari_giris_ister[/users/me/stats] PASSED [ 11%]
+../tests/integration/test_access_control.py::test_IT34_uye_sayfalari_giris_ister[/rentals/my-rentals] PASSED [ 11%]
+../tests/integration/test_access_control.py::test_IT34_uye_sayfalari_giris_ister[/rentals/active] PASSED [ 12%]
+../tests/integration/test_access_control.py::test_IT35_herkese_acik_sayfalar[/] PASSED [ 12%]
+../tests/integration/test_access_control.py::test_IT35_herkese_acik_sayfalar[/health] PASSED [ 13%]
+../tests/integration/test_access_control.py::test_IT35_herkese_acik_sayfalar[/books/] PASSED [ 13%]
+../tests/integration/test_access_control.py::test_IT35_herkese_acik_sayfalar[/books/1] PASSED [ 13%]
+../tests/integration/test_access_control.py::test_IT35_herkese_acik_sayfalar[/books/top-10] PASSED [ 14%]
+../tests/integration/test_access_control.py::test_IT35_herkese_acik_sayfalar[/books/newest] PASSED [ 14%]
+../tests/integration/test_access_control.py::test_IT35_herkese_acik_sayfalar[/authors] PASSED [ 15%]
+../tests/integration/test_access_control.py::test_IT35_herkese_acik_sayfalar[/categories] PASSED [ 15%]
+../tests/integration/test_access_control.py::test_IT36_silinen_kullanicinin_eski_tokeni_gecersiz PASSED [ 16%]
+../tests/integration/test_access_control.py::test_IT66_beklenmeyen_hata_ic_ayrinti_sizdirmamali XFAIL [ 16%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT25_gecerli_kayit_user_roluyle_olusur PASSED [ 17%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT26_kayitli_eposta_reddedilir PASSED [ 17%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT27_istemci_kendini_admin_yapamaz PASSED [ 17%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT28_bos_zorunlu_alan_reddedilmeli[name] XFAIL [ 18%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT28_bos_zorunlu_alan_reddedilmeli[password] XFAIL [ 18%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT29_metin_uzunlugu_sinirlari[phone_num-19-True] PASSED [ 19%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT29_metin_uzunlugu_sinirlari[phone_num-20-True] PASSED [ 19%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT29_metin_uzunlugu_sinirlari[phone_num-21-False] XFAIL [ 20%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT29_metin_uzunlugu_sinirlari[name-254-True] PASSED [ 20%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT29_metin_uzunlugu_sinirlari[name-255-True] PASSED [ 20%]
+../tests/integration/test_auth_api.py::TestRegister::test_IT29_metin_uzunlugu_sinirlari[name-256-False] XFAIL [ 21%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT30_giris_kurallari[K1-eposta-yok-json] PASSED [ 21%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT30_giris_kurallari[K1-eposta-yok-swagger-form] PASSED [ 22%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT30_giris_kurallari[K2-parola-yanlis-json] PASSED [ 22%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT30_giris_kurallari[K2-parola-yanlis-swagger-form] PASSED [ 23%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT30_giris_kurallari[K3-hesap-silinmis-json] PASSED [ 23%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT30_giris_kurallari[K3-hesap-silinmis-swagger-form] PASSED [ 24%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT30_giris_kurallari[K4-basarili-json] PASSED [ 24%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT30_giris_kurallari[K4-basarili-swagger-form] PASSED [ 24%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT31_hata_mesaji_epostanin_varligini_ele_vermez PASSED [ 25%]
+../tests/integration/test_auth_api.py::TestLoginDecisionTable::test_IT32_sql_enjeksiyonu_ise_yaramaz PASSED [ 25%]
+../tests/integration/test_authors_categories_api.py::test_IT54_ekle_ve_listele[authors] PASSED [ 26%]
+../tests/integration/test_authors_categories_api.py::test_IT54_ekle_ve_listele[categories] PASSED [ 26%]
+../tests/integration/test_authors_categories_api.py::test_IT55_ayni_ad_ikinci_kez_eklenemez[authors] PASSED [ 27%]
+../tests/integration/test_authors_categories_api.py::test_IT55_ayni_ad_ikinci_kez_eklenemez[categories] PASSED [ 27%]
+../tests/integration/test_authors_categories_api.py::test_IT56_bos_ad_reddedilmeli[bos-authors] XFAIL [ 27%]
+../tests/integration/test_authors_categories_api.py::test_IT56_bos_ad_reddedilmeli[bos-categories] XFAIL [ 28%]
+../tests/integration/test_authors_categories_api.py::test_IT56_bos_ad_reddedilmeli[sadece-bosluk-authors] XFAIL [ 28%]
+../tests/integration/test_authors_categories_api.py::test_IT56_bos_ad_reddedilmeli[sadece-bosluk-categories] XFAIL [ 29%]
+../tests/integration/test_authors_categories_api.py::test_IT57_silme_karar_tablosu[K1-kayit-yok-authors] PASSED [ 29%]
+../tests/integration/test_authors_categories_api.py::test_IT57_silme_karar_tablosu[K1-kayit-yok-categories] PASSED [ 30%]
+../tests/integration/test_authors_categories_api.py::test_IT57_silme_karar_tablosu[K2-kitabi-var-authors] PASSED [ 30%]
+../tests/integration/test_authors_categories_api.py::test_IT57_silme_karar_tablosu[K2-kitabi-var-categories] PASSED [ 31%]
+../tests/integration/test_authors_categories_api.py::test_IT57_silme_karar_tablosu[K3-kitabi-yok-authors] PASSED [ 31%]
+../tests/integration/test_authors_categories_api.py::test_IT57_silme_karar_tablosu[K3-kitabi-yok-categories] PASSED [ 31%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT37_filtre_siniflari[kucuk-harf] PASSED [ 32%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT37_filtre_siniflari[kismi-ad] PASSED [ 32%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT37_filtre_siniflari[sonuc-yok] PASSED [ 33%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT37_filtre_siniflari[yazar] PASSED [ 33%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT37_filtre_siniflari[kategori] PASSED [ 34%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT37_filtre_siniflari[yazar+arama] PASSED [ 34%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT37_filtre_siniflari[yazar+uyusmayan-kategori] PASSED [ 34%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT37_filtre_siniflari[sql-enjeksiyonu] PASSED [ 35%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT38_filtre_yoksa_tum_kitaplar PASSED [ 35%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT39_readme_deki_category_id_filtresi_calismali XFAIL [ 36%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT40_yazar_adiyla_arama XFAIL [ 36%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT41_kitap_detayi[1-200] PASSED [ 37%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT41_kitap_detayi[41-200] PASSED [ 37%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT41_kitap_detayi[0-404] PASSED [ 37%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT41_kitap_detayi[9999-404] PASSED [ 38%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT41_kitap_detayi[abc-422] PASSED [ 38%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT42_ilk_10_siniri[/books/top-10-9] PASSED [ 39%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT42_ilk_10_siniri[/books/top-10-10] PASSED [ 39%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT42_ilk_10_siniri[/books/top-10-11] PASSED [ 40%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT42_ilk_10_siniri[/books/newest-9] PASSED [ 40%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT42_ilk_10_siniri[/books/newest-10] PASSED [ 41%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT42_ilk_10_siniri[/books/newest-11] PASSED [ 41%]
+../tests/integration/test_books_api.py::TestListAndFilter::test_IT43_top10_en_cok_kiralanana_gore_sirali PASSED [ 41%]
+../tests/integration/test_books_api.py::TestCreate::test_IT44_gecerli_kitap_eklenir_ve_listelenir PASSED [ 42%]
+../tests/integration/test_books_api.py::TestCreate::test_IT45_olmayan_yazar_veya_kategori_404[author_id] PASSED [ 42%]
+../tests/integration/test_books_api.py::TestCreate::test_IT45_olmayan_yazar_veya_kategori_404[categorie_id] PASSED [ 43%]
+../tests/integration/test_books_api.py::TestCreate::test_IT46_yanlis_turde_veya_bos_deger_422[stock-abc] PASSED [ 43%]
+../tests/integration/test_books_api.py::TestCreate::test_IT46_yanlis_turde_veya_bos_deger_422[stock-1.5] PASSED [ 44%]
+../tests/integration/test_books_api.py::TestCreate::test_IT46_yanlis_turde_veya_bos_deger_422[page_num-] PASSED [ 44%]
+../tests/integration/test_books_api.py::TestCreate::test_IT46_yanlis_turde_veya_bos_deger_422[name-] PASSED [ 44%]
+../tests/integration/test_books_api.py::TestCreate::test_IT47_kapak_resmi_zorunlu PASSED [ 45%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[stok-0] PASSED [ 45%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[stok-eksi1] XFAIL [ 46%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[mevcut-stoktan-fazla] XFAIL [ 46%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[sayfa-1] PASSED [ 47%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[sayfa-0] XFAIL [ 47%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[yil-arti10] PASSED [ 48%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[yil-arti11] XFAIL [ 48%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[yil-eksi1] XFAIL [ 48%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[ad-sadece-bosluk] XFAIL [ 49%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[ad-255] PASSED [ 49%]
+../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[ad-256] XFAIL [ 50%]
+../tests/integration/test_books_api.py::TestCreate::test_IT49_kapak_dosyasi[png-tam-5MB] PASSED [ 50%]
+../tests/integration/test_books_api.py::TestCreate::test_IT49_kapak_dosyasi[png-5MB-arti-1-bayt] XFAIL [ 51%]
+../tests/integration/test_books_api.py::TestCreate::test_IT49_kapak_dosyasi[html-dosyasi] XFAIL [ 51%]
+../tests/integration/test_books_api.py::TestUpdateAndDelete::test_IT50_admin_kitabi_duzenleyebilmeli XFAIL [ 51%]
+../tests/integration/test_books_api.py::TestUpdateAndDelete::test_IT51_silme_yumusaktir_ve_kitap_listeden_duser PASSED [ 52%]
+../tests/integration/test_books_api.py::TestUpdateAndDelete::test_IT52_olmayan_kitap_silinemez PASSED [ 52%]
+../tests/integration/test_books_api.py::TestUpdateAndDelete::test_IT53_kiradaki_kitap_silinse_de_iade_edilebilir PASSED [ 53%]
+../tests/integration/test_database_schema.py::test_IT01_baslangic_verisi_raporla_ayni[roles-2] PASSED [ 53%]
+../tests/integration/test_database_schema.py::test_IT01_baslangic_verisi_raporla_ayni[users-1] PASSED [ 54%]
+../tests/integration/test_database_schema.py::test_IT01_baslangic_verisi_raporla_ayni[categories-13] PASSED [ 54%]
+../tests/integration/test_database_schema.py::test_IT01_baslangic_verisi_raporla_ayni[authors-40] PASSED [ 55%]
+../tests/integration/test_database_schema.py::test_IT01_baslangic_verisi_raporla_ayni[books-41] PASSED [ 55%]
+../tests/integration/test_database_schema.py::test_IT02_tablo_kolonlari_raporla_ayni[users] XFAIL [ 55%]
+../tests/integration/test_database_schema.py::test_IT02_tablo_kolonlari_raporla_ayni[books] PASSED [ 56%]
+../tests/integration/test_database_schema.py::test_IT02_tablo_kolonlari_raporla_ayni[rents] PASSED [ 56%]
+../tests/integration/test_database_schema.py::test_IT03_check_kisitlari_gecersiz_stogu_engeller[stok-negatif] XFAIL [ 57%]
+../tests/integration/test_database_schema.py::test_IT03_check_kisitlari_gecersiz_stogu_engeller[mevcut-negatif] XFAIL [ 57%]
+../tests/integration/test_database_schema.py::test_IT03_check_kisitlari_gecersiz_stogu_engeller[mevcut-stoktan-fazla] XFAIL [ 58%]
+../tests/integration/test_database_schema.py::test_IT04_check_sinirindaki_gecerli_degerler_kabul_edilir[0-0] PASSED [ 58%]
+../tests/integration/test_database_schema.py::test_IT04_check_sinirindaki_gecerli_degerler_kabul_edilir[1-0] PASSED [ 58%]
+../tests/integration/test_database_schema.py::test_IT04_check_sinirindaki_gecerli_degerler_kabul_edilir[1-1] PASSED [ 59%]
+../tests/integration/test_database_schema.py::test_IT05_yabanci_anahtar_olmayan_yazari_engeller PASSED [ 59%]
+../tests/integration/test_database_schema.py::test_IT06_eposta_benzersizdir PASSED [ 60%]
+../tests/integration/test_rent_book_procedure.py::test_IT07_mevcut_adet_siniri[0-sinirin-alti] PASSED [ 60%]
+../tests/integration/test_rent_book_procedure.py::test_IT07_mevcut_adet_siniri[1-sinir] PASSED [ 61%]
+../tests/integration/test_rent_book_procedure.py::test_IT07_mevcut_adet_siniri[2-sinirin-ustu] PASSED [ 61%]
+../tests/integration/test_rent_book_procedure.py::test_IT08_hata_olursa_hicbir_sey_degismez PASSED [ 62%]
+../tests/integration/test_rent_book_procedure.py::test_IT09_son_kopya_ayni_anda_iki_kisiye_verilmemeli XFAIL [ 62%]
+../tests/integration/test_rent_book_procedure.py::test_IT10_es_zamanli_cift_iade_stogu_bir_kez_artirmali XFAIL [ 62%]
+../tests/integration/test_rentals_api.py::TestStateTransition::test_IT11_yok_aktif_iade_edildi PASSED [ 63%]
+../tests/integration/test_rentals_api.py::TestStateTransition::test_IT12_aktif_gecikmis_iade_edildi PASSED [ 63%]
+../tests/integration/test_rentals_api.py::TestStateTransition::test_IT13_gecersiz_gecis_iade_edilen_tekrar_iade_edilemez PASSED [ 64%]
+../tests/integration/test_rentals_api.py::TestStateTransition::test_IT14_iade_edilen_kitap_yeniden_kiralanabilir PASSED [ 64%]
+../tests/integration/test_rentals_api.py::TestReturnDecisionTable::test_IT15_iade_kurallari[K1-token-yok] PASSED [ 65%]
+../tests/integration/test_rentals_api.py::TestReturnDecisionTable::test_IT15_iade_kurallari[K2-kiralama-yok] PASSED [ 65%]
+../tests/integration/test_rentals_api.py::TestReturnDecisionTable::test_IT15_iade_kurallari[K3-baskasinin] PASSED [ 65%]
+../tests/integration/test_rentals_api.py::TestReturnDecisionTable::test_IT15_iade_kurallari[K4-zaten-iade] PASSED [ 66%]
+../tests/integration/test_rentals_api.py::TestReturnDecisionTable::test_IT15_iade_kurallari[K5-kendi-kiralamasi] PASSED [ 66%]
+../tests/integration/test_rentals_api.py::TestReturnDecisionTable::test_IT15_iade_kurallari[K6-admin-baskasi-adina] PASSED [ 67%]
+../tests/integration/test_rentals_api.py::TestCreateRental::test_IT16_iade_tarihi_14_gun_sonrasi PASSED [ 67%]
+../tests/integration/test_rentals_api.py::TestCreateRental::test_IT17_stok_yoksa_400 PASSED [ 68%]
+../tests/integration/test_rentals_api.py::TestCreateRental::test_IT18_giris_yapmadan_kiralanamaz PASSED [ 68%]
+../tests/integration/test_rentals_api.py::TestCreateRental::test_IT19_gecersiz_govde_422[alan-yok] PASSED [ 68%]
+../tests/integration/test_rentals_api.py::TestCreateRental::test_IT19_gecersiz_govde_422[metin] PASSED [ 69%]
+../tests/integration/test_rentals_api.py::TestCreateRental::test_IT19_gecersiz_govde_422[null] PASSED [ 69%]
+../tests/integration/test_rentals_api.py::TestCreateRental::test_IT20_silinmis_kitap_kiralanamamali XFAIL [ 70%]
+../tests/integration/test_rentals_api.py::TestCreateRental::test_IT21_var_olmayan_kitap_404_vermeli XFAIL [ 70%]
+../tests/integration/test_rentals_api.py::TestLists::test_IT22_kullanici_yalnizca_kendi_kiralamalarini_gorur PASSED [ 71%]
+../tests/integration/test_rentals_api.py::TestLists::test_IT23_admin_tum_kiralamalari_ayrintili_gorur PASSED [ 71%]
+../tests/integration/test_rentals_api.py::TestLists::test_IT24_gecikme_siniri[1dk-gecti] PASSED [ 72%]
+../tests/integration/test_rentals_api.py::TestLists::test_IT24_gecikme_siniri[1dk-var] PASSED [ 72%]
+../tests/integration/test_users_api.py::test_IT58_profil_rol_bilgisiyle_gelir_parola_ozeti_gelmez PASSED [ 72%]
+../tests/integration/test_users_api.py::test_IT59_profil_guncelleme_kombinasyonlari[yalniz-adres] PASSED [ 73%]
+../tests/integration/test_users_api.py::test_IT59_profil_guncelleme_kombinasyonlari[yalniz-telefon] PASSED [ 73%]
+../tests/integration/test_users_api.py::test_IT59_profil_guncelleme_kombinasyonlari[ikisi] PASSED [ 74%]
+../tests/integration/test_users_api.py::test_IT59_profil_guncelleme_kombinasyonlari[hicbiri] PASSED [ 74%]
+../tests/integration/test_users_api.py::test_IT59_profil_guncelleme_kombinasyonlari[adresi-temizle] PASSED [ 75%]
+../tests/integration/test_users_api.py::test_IT60_profil_guncellemeyle_rol_veya_eposta_degismez PASSED [ 75%]
+../tests/integration/test_users_api.py::test_IT61_telefon_uzunluk_siniri[20-True] PASSED [ 75%]
+../tests/integration/test_users_api.py::test_IT61_telefon_uzunluk_siniri[21-False] XFAIL [ 76%]
+../tests/integration/test_users_api.py::test_IT62_kullanici_kendi_hesabini_silebilmeli XFAIL [ 76%]
+../tests/integration/test_users_api.py::test_IT63_admin_kullanici_silebilmeli XFAIL [ 77%]
+../tests/integration/test_users_api.py::test_IT64_olmayan_kullanici_silme_404 PASSED [ 77%]
+../tests/integration/test_users_api.py::test_IT65_silinmis_kullanicilar_listede_gorunmez PASSED [ 78%]
+../tests/unit/test_database.py::test_UT19_baglanti_adresi_ayristirilir[tam-adres] PASSED [ 78%]
+../tests/unit/test_database.py::test_UT19_baglanti_adresi_ayristirilir[port-yok-varsayilan-5432] PASSED [ 79%]
+../tests/unit/test_database.py::test_UT19_baglanti_adresi_ayristirilir[parola-yok] PASSED [ 79%]
+../tests/unit/test_database.py::test_UT20_env_example_adresi_calismali XFAIL [ 79%]
+../tests/unit/test_database.py::test_UT21_bicimsiz_adres_anlasilir_hata_verir PASSED [ 80%]
+../tests/unit/test_database.py::test_UT22_basarili_islem_commit_edilir PASSED [ 80%]
+../tests/unit/test_database.py::test_UT23_hata_olursa_rollback_yapilir_ve_baglanti_kapanir PASSED [ 81%]
+../tests/unit/test_dependencies.py::test_UT09_gecerli_token_kullaniciyi_dondurur PASSED [ 81%]
+../tests/unit/test_dependencies.py::test_UT10_gecersiz_token_veritabanina_gitmeden_401 PASSED [ 82%]
+../tests/unit/test_dependencies.py::test_UT11_token_gecerli_ama_kullanici_yoksa_401 PASSED [ 82%]
+../tests/unit/test_dependencies.py::test_UT12_silinmis_kullanici_aktif_sayilmaz PASSED [ 82%]
+../tests/unit/test_dependencies.py::test_UT13_yalnizca_admin_rolu_gecer[1-True] PASSED [ 83%]
+../tests/unit/test_dependencies.py::test_UT13_yalnizca_admin_rolu_gecer[2-False] PASSED [ 83%]
+../tests/unit/test_dependencies.py::test_UT13_yalnizca_admin_rolu_gecer[0-False] PASSED [ 84%]
+../tests/unit/test_dependencies.py::test_UT13_yalnizca_admin_rolu_gecer[None-False] PASSED [ 84%]
+../tests/unit/test_schemas.py::test_UT14_gecerli_eposta_siniflari[basit] PASSED [ 85%]
+../tests/unit/test_schemas.py::test_UT14_gecerli_eposta_siniflari[arti-ve-alt-alan] PASSED [ 85%]
+../tests/unit/test_schemas.py::test_UT15_gecersiz_eposta_siniflari[bos] PASSED [ 86%]
+../tests/unit/test_schemas.py::test_UT15_gecersiz_eposta_siniflari[at-yok] PASSED [ 86%]
+../tests/unit/test_schemas.py::test_UT15_gecersiz_eposta_siniflari[alan-yok] PASSED [ 86%]
+../tests/unit/test_schemas.py::test_UT15_gecersiz_eposta_siniflari[ad-yok] PASSED [ 87%]
+../tests/unit/test_schemas.py::test_UT15_gecersiz_eposta_siniflari[nokta-yok] PASSED [ 87%]
+../tests/unit/test_schemas.py::test_UT15_gecersiz_eposta_siniflari[bosluklu] PASSED [ 88%]
+../tests/unit/test_schemas.py::test_UT15_gecersiz_eposta_siniflari[cift-at] PASSED [ 88%]
+../tests/unit/test_schemas.py::test_UT15_gecersiz_eposta_siniflari[null] PASSED [ 89%]
+../tests/unit/test_schemas.py::test_UT16_zorunlu_alan_eksikse_hata[email] PASSED [ 89%]
+../tests/unit/test_schemas.py::test_UT16_zorunlu_alan_eksikse_hata[name] PASSED [ 89%]
+../tests/unit/test_schemas.py::test_UT16_zorunlu_alan_eksikse_hata[password] PASSED [ 90%]
+../tests/unit/test_schemas.py::test_UT17_adres_ve_telefon_istege_bagli PASSED [ 90%]
+../tests/unit/test_schemas.py::test_UT18_kiralama_book_id_tam_sayi_olmali[5-True0] PASSED [ 91%]
+../tests/unit/test_schemas.py::test_UT18_kiralama_book_id_tam_sayi_olmali[5-True1] PASSED [ 91%]
+../tests/unit/test_schemas.py::test_UT18_kiralama_book_id_tam_sayi_olmali[abc-False] PASSED [ 92%]
+../tests/unit/test_schemas.py::test_UT18_kiralama_book_id_tam_sayi_olmali[1.5-False] PASSED [ 92%]
+../tests/unit/test_schemas.py::test_UT18_kiralama_book_id_tam_sayi_olmali[None-False] PASSED [ 93%]
+../tests/unit/test_security.py::TestPassword::test_UT01_ozet_duz_metin_degildir_ve_dogrulanir PASSED [ 93%]
+../tests/unit/test_security.py::TestPassword::test_UT02_yanlis_parola_reddedilir[kucuk-harf] PASSED [ 93%]
+../tests/unit/test_security.py::TestPassword::test_UT02_yanlis_parola_reddedilir[eksik-karakter] PASSED [ 94%]
+../tests/unit/test_security.py::TestPassword::test_UT02_yanlis_parola_reddedilir[sonda-bosluk] PASSED [ 94%]
+../tests/unit/test_security.py::TestPassword::test_UT02_yanlis_parola_reddedilir[bos] PASSED [ 95%]
+../tests/unit/test_security.py::TestPassword::test_UT03_ayni_parola_farkli_ozet_uretir PASSED [ 95%]
+../tests/unit/test_security.py::TestToken::test_UT04_token_icindeki_eposta_geri_okunur PASSED [ 96%]
+../tests/unit/test_security.py::TestToken::test_UT05_varsayilan_omur_30_dakika PASSED [ 96%]
+../tests/unit/test_security.py::TestToken::test_UT06_sure_siniri[sure-1sn-once-doldu] PASSED [ 96%]
+../tests/unit/test_security.py::TestToken::test_UT06_sure_siniri[60sn-var] PASSED [ 97%]
+../tests/unit/test_security.py::TestToken::test_UT07_sifir_sure_30_dakikaya_donusmemeli XFAIL [ 97%]
+../tests/unit/test_security.py::TestToken::test_UT08_gecersiz_token_siniflari[bicimsiz] PASSED [ 98%]
+../tests/unit/test_security.py::TestToken::test_UT08_gecersiz_token_siniflari[bos] PASSED [ 98%]
+../tests/unit/test_security.py::TestToken::test_UT08_gecersiz_token_siniflari[baska-anahtar] PASSED [ 99%]
+../tests/unit/test_security.py::TestToken::test_UT08_gecersiz_token_siniflari[sub-alani-yok] PASSED [ 99%]
+../tests/unit/test_security.py::TestToken::test_UT08_gecersiz_token_siniflari[alg-none-saldirisi] PASSED [100%]
+
+---------- coverage: platform linux, python 3.11.18-final-0 ----------
+Name                        Stmts   Miss Branch BrPart  Cover
+-------------------------------------------------------------
+app/core/__init__.py            0      0      0      0   100%
+app/core/config.py             15      0      0      0   100%
+app/core/dependencies.py       24      0      8      0   100%
+app/core/security.py           25      0      2      0   100%
+app/database.py                50      8      4      0    81%
+app/main.py                    25      0      0      0   100%
+app/routers/__init__.py         0      0      0      0   100%
+app/routers/auth.py            46      2     12      1    95%
+app/routers/authors.py         37      2      6      0    95%
+app/routers/books.py           96      1     24      2    98%
+app/routers/categories.py      37      2      6      0    95%
+app/routers/rentals.py         60      3     10      1    94%
+app/routers/users.py           62      3     12      1    95%
+app/schemas.py                100      0      0      0   100%
+-------------------------------------------------------------
+TOTAL                         577     21     84      5    96%
+
+
+=========================== short test summary info ============================
+XFAIL ../tests/integration/test_access_control.py::test_IT66_beklenmeyen_hata_ic_ayrinti_sizdirmamali - BUG-22: DEBUG varsayılan açık; 500 yanıtında Python traceback'i istemciye gidiyor
+XFAIL ../tests/integration/test_auth_api.py::TestRegister::test_IT28_bos_zorunlu_alan_reddedilmeli[name] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_auth_api.py::TestRegister::test_IT28_bos_zorunlu_alan_reddedilmeli[password] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_auth_api.py::TestRegister::test_IT29_metin_uzunlugu_sinirlari[phone_num-21-False] - BUG-06: Kolon sınırını aşan metin 4xx yerine 500 veriyor
+XFAIL ../tests/integration/test_auth_api.py::TestRegister::test_IT29_metin_uzunlugu_sinirlari[name-256-False] - BUG-06: Kolon sınırını aşan metin 4xx yerine 500 veriyor
+XFAIL ../tests/integration/test_authors_categories_api.py::test_IT56_bos_ad_reddedilmeli[bos-authors] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_authors_categories_api.py::test_IT56_bos_ad_reddedilmeli[bos-categories] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_authors_categories_api.py::test_IT56_bos_ad_reddedilmeli[sadece-bosluk-authors] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_authors_categories_api.py::test_IT56_bos_ad_reddedilmeli[sadece-bosluk-categories] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_books_api.py::TestListAndFilter::test_IT39_readme_deki_category_id_filtresi_calismali - BUG-10: README'deki category_id filtresi sessizce yok sayılıyor (gerçek ad: categorie_id)
+XFAIL ../tests/integration/test_books_api.py::TestListAndFilter::test_IT40_yazar_adiyla_arama - BUG-12: Arama kutusu yazar adıyla arama vaat ediyor ama yalnızca kitap adına bakılıyor
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[stok-eksi1] - BUG-02: Rapordaki CHECK kısıtları init.sql'de yok; negatif/tutarsız stok kaydediliyor
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[mevcut-stoktan-fazla] - BUG-02: Rapordaki CHECK kısıtları init.sql'de yok; negatif/tutarsız stok kaydediliyor
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[sayfa-0] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[yil-arti11] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[yil-eksi1] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[ad-sadece-bosluk] - BUG-07: Arayüzdeki zorunlu alan/aralık kuralları API'de yok
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT48_sayisal_ve_metinsel_sinirlar[ad-256] - BUG-06: Kolon sınırını aşan metin 4xx yerine 500 veriyor
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT49_kapak_dosyasi[png-5MB-arti-1-bayt] - BUG-08: Kapak yüklemede sunucu dosya türünü ve boyutunu denetlemiyor
+XFAIL ../tests/integration/test_books_api.py::TestCreate::test_IT49_kapak_dosyasi[html-dosyasi] - BUG-08: Kapak yüklemede sunucu dosya türünü ve boyutunu denetlemiyor
+XFAIL ../tests/integration/test_books_api.py::TestUpdateAndDelete::test_IT50_admin_kitabi_duzenleyebilmeli - BUG-11: Raporda olan kitap düzenleme özelliği yok
+XFAIL ../tests/integration/test_database_schema.py::test_IT02_tablo_kolonlari_raporla_ayni[users] - BUG-01: users.delete_date kolonu init.sql'de yok; kullanıcı silme 500 veriyor
+XFAIL ../tests/integration/test_database_schema.py::test_IT03_check_kisitlari_gecersiz_stogu_engeller[stok-negatif] - BUG-02: Rapordaki CHECK kısıtları init.sql'de yok; negatif/tutarsız stok kaydediliyor
+XFAIL ../tests/integration/test_database_schema.py::test_IT03_check_kisitlari_gecersiz_stogu_engeller[mevcut-negatif] - BUG-02: Rapordaki CHECK kısıtları init.sql'de yok; negatif/tutarsız stok kaydediliyor
+XFAIL ../tests/integration/test_database_schema.py::test_IT03_check_kisitlari_gecersiz_stogu_engeller[mevcut-stoktan-fazla] - BUG-02: Rapordaki CHECK kısıtları init.sql'de yok; negatif/tutarsız stok kaydediliyor
+XFAIL ../tests/integration/test_rent_book_procedure.py::test_IT09_son_kopya_ayni_anda_iki_kisiye_verilmemeli - BUG-03: Son kopya aynı anda iki kişiye kiralanabiliyor (rent_book satırı kilitlemiyor)
+XFAIL ../tests/integration/test_rent_book_procedure.py::test_IT10_es_zamanli_cift_iade_stogu_bir_kez_artirmali - BUG-04: Aynı kiralama eşzamanlı iki kez iade edilebiliyor, stok şişiyor
+XFAIL ../tests/integration/test_rentals_api.py::TestCreateRental::test_IT20_silinmis_kitap_kiralanamamali - BUG-05: Silinmiş (soft delete) kitap hâlâ kiralanabiliyor
+XFAIL ../tests/integration/test_rentals_api.py::TestCreateRental::test_IT21_var_olmayan_kitap_404_vermeli - BUG-09: Var olmayan kitap için 404 yerine 'out of stock' dönüyor
+XFAIL ../tests/integration/test_users_api.py::test_IT61_telefon_uzunluk_siniri[21-False] - BUG-06: Kolon sınırını aşan metin 4xx yerine 500 veriyor
+XFAIL ../tests/integration/test_users_api.py::test_IT62_kullanici_kendi_hesabini_silebilmeli - BUG-01: users.delete_date kolonu init.sql'de yok; kullanıcı silme 500 veriyor
+XFAIL ../tests/integration/test_users_api.py::test_IT63_admin_kullanici_silebilmeli - BUG-01: users.delete_date kolonu init.sql'de yok; kullanıcı silme 500 veriyor
+XFAIL ../tests/unit/test_database.py::test_UT20_env_example_adresi_calismali - BUG-14: .env.example'daki DATABASE_URL biçimi uygulama tarafından okunamıyor
+XFAIL ../tests/unit/test_security.py::TestToken::test_UT07_sifir_sure_30_dakikaya_donusmemeli - BUG-13: create_access_token(timedelta(0)) 0 yerine 30 dakikalık token üretiyor
+======================= 195 passed, 34 xfailed in 10.62s =======================

@@ -1,0 +1,85 @@
+# Test ortamı. Projenin asıl docker-compose.yml dosyasından TAMAMEN bağımsızdır:
+#  - ayrı proje adı, ayrı portlar (18000 ve 13000)
+#  - veritabanları tmpfs üzerinde: konteyner kapanınca veri de silinir
+# Yani testler geliştirme veritabanınızdaki (postgres_data) verilere dokunmaz.
+name: ceng301-test
+
+x-postgres: &postgres
+  image: postgres:15-alpine
+  tmpfs: [/var/lib/postgresql/data]
+  healthcheck:
+    test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres"]
+    interval: 1s
+    timeout: 3s
+    retries: 60
+
+services:
+  # ---------- pytest: birim + entegrasyon ----------
+  test-db:
+    <<: *postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ceng301_test
+
+  backend-tests:
+    build:
+      context: ..
+      dockerfile: tests/backend/Dockerfile
+    depends_on:
+      test-db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@test-db:5432/ceng301_test
+      SECRET_KEY: test-secret-key
+      ALGORITHM: HS256
+      ACCESS_TOKEN_EXPIRE_MINUTES: 30
+      UPLOAD_DIR: /tmp/uploads
+      INIT_SQL: /init.sql
+    volumes:
+      - ../backend:/app:ro          # test edilen kod (salt okunur)
+      - ./backend:/tests:ro
+      - ../init.sql:/init.sql:ro
+      - ./results:/results
+
+  # ---------- Playwright: sistem + kabul (tüm sistem ayakta) ----------
+  e2e-db:
+    <<: *postgres
+    profiles: [e2e]
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ceng301
+    volumes:
+      - ../init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+  e2e-backend:
+    build: ../backend
+    profiles: [e2e]
+    depends_on:
+      e2e-db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@e2e-db:5432/ceng301
+      SECRET_KEY: test-secret-key
+    ports: ["18000:8000"]
+    networks:
+      default:
+        aliases: [backend]          # nginx.conf "backend" adını arıyor
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 1s
+      timeout: 3s
+      retries: 60
+
+  e2e-frontend:
+    build: ../frontend/glc2526
+    profiles: [e2e]
+    depends_on:
+      e2e-backend: { condition: service_healthy }
+    ports: ["13000:80"]
+    # Projenin Dockerfile'ındaki HEALTHCHECK "localhost" (-> ::1) kullandığı için hep "unhealthy" (BUG-21).
+    # Ortamın ayağa kalktığını bekleyebilmek için burada 127.0.0.1 ile eziyoruz.
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://127.0.0.1/"]
+      interval: 1s
+      timeout: 3s
+      retries: 60

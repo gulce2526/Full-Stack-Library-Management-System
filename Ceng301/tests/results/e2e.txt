@@ -1,0 +1,24 @@
+
+Running 19 tests using 1 worker
+
+  ✓   1 specs/acceptance.spec.js:18:3 › Ziyaretçi › KT01 kataloğu arayabilir ve kategoriye/yazara göre süzebilir (576ms)
+  ✘   2 support.js:73:3 › Ziyaretçi › KT02 arama kutusuna yazar adı yazınca kitaplarını bulmalı [BUG-12] (566ms)
+  ✓   3 specs/acceptance.spec.js:45:3 › Ziyaretçi › KT03 giriş yapmadan kitap kiralayamaz (358ms)
+  ✓   4 specs/acceptance.spec.js:53:3 › Üye › KT04 kitap kiralar; profilinde 14 gün sonraki iade tarihini görür (1.9s)
+  ✓   5 specs/acceptance.spec.js:74:3 › Üye › KT05 adresini günceller ve değişiklik kalıcı olur (1.7s)
+  ✘   6 support.js:73:3 › Üye › KT06 katalog kartı, tüm kopyaları kirada olan kitabı "kiralanabilir" göstermemeli [BUG-15] (1.1s)
+  ✘   7 support.js:73:3 › Üye › KT07 hesabını silebilmeli [BUG-01] (514ms)
+  ✓   8 specs/acceptance.spec.js:102:3 › Yönetici › KT08 panelde güncel istatistikleri, kiralamaları ve üyeleri görür (2.1s)
+  ✘   9 support.js:73:3 › Yönetici › KT09 var olan bir kitabı düzenleyebilmeli [BUG-11] (1.4s)
+  ✓  10 specs/system.spec.js:6:1 › ST01 katalog: ekrandaki kitap sayısı veritabanıyla aynı, Top 10 görünüyor (389ms)
+  ✓  11 specs/system.spec.js:13:1 › ST02 uçtan uca: kayıt ol, giriş yap, kirala, iade et (2.5s)
+  ✓  12 specs/system.spec.js:40:1 › ST03 iki kullanıcı: son kopyayı alan kazanır, sayfası eski kalan uyarı görür (2.2s)
+  ✓  13 specs/system.spec.js:52:1 › ST04 yönetici kitap ekler, kapak resmi sunucudan yüklenir, kitabı siler (1.6s)
+  ✓  14 specs/system.spec.js:83:1 › ST05 yönetici olmayan kullanıcı /admin sayfasına giremez (1.6s)
+  ✘  15 support.js:73:3 › ST06 yönetici /admin sayfasını yenileyince panelde kalmalı [BUG-19] (1.4s)
+  ✘  16 support.js:73:3 › ST07 "a@b" e-postasıyla kayıtta sayfa beyaz ekrana düşmemeli [BUG-16] (1.4s)
+  ✘  17 support.js:73:3 › ST08 frontend imajının HEALTHCHECK komutu başarılı olmalı [BUG-21] (218ms)
+  ✓  18 specs/system.spec.js:119:1 › ST09 API dokümantasyonu açılıyor ve tüm uç noktaları listeliyor (93ms)
+  ✓  19 specs/system.spec.js:126:1 › ST10 oturum sayfa yenilenince korunur, çıkış yapınca kapanır (1.9s)
+
+  19 passed (24.9s)

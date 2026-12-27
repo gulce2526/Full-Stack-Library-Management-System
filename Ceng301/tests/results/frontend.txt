@@ -1,0 +1,63 @@
+
+ RUN  v4.1.12 /Users/glc2526/Documents/GitHub/Full-Stack-Library-Management-System/Ceng301/tests/frontend
+
+ ✓ specs/components.test.jsx > BookCard > FT01 stok varsa RENT NOW, stok yoksa Sold Out 80ms
+ ✓ specs/components.test.jsx > BookCard > FT02 tüm kopyalar kiradayken kart "kiralanabilir" görünmemeli [BUG-15] 7ms
+ ✓ specs/components.test.jsx > BookCard > FT03 kapak adresi: dış bağlantı 2ms
+ ✓ specs/components.test.jsx > BookCard > FT03 kapak adresi: sunucuya yüklenmiş 1ms
+ ✓ specs/components.test.jsx > BookCard > FT03 kapak adresi: resim yok 1ms
+ ✓ specs/components.test.jsx > BookCard > FT04 eksik veriyle çökmez 1ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT23 kabul: stok 0 (alt sınır) 145ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT23 kabul: sayfa 1 (alt sınır) 41ms
+ ✓ specs/pages.test.jsx > Home — KARAR TABLOSU: seçime göre API adresi ve başlık > FT13 ana sayfa 123ms
+ ✓ specs/pages.test.jsx > Home — KARAR TABLOSU: seçime göre API adresi ve başlık > FT13 tümü 8ms
+ ✓ specs/pages.test.jsx > Home — KARAR TABLOSU: seçime göre API adresi ve başlık > FT13 kategori 7ms
+ ✓ specs/pages.test.jsx > Home — KARAR TABLOSU: seçime göre API adresi ve başlık > FT13 yazar 8ms
+ ✓ specs/pages.test.jsx > Home — KARAR TABLOSU: seçime göre API adresi ve başlık > FT13 arama (özel karakter) 8ms
+ ✓ specs/pages.test.jsx > Home — KARAR TABLOSU: seçime göre API adresi ve başlık > FT14 sunucu hatasında mesaj gösterilir 5ms
+ ✓ specs/pages.test.jsx > BookDetail — KARAR TABLOSU: giriş yapılmış mı? x stok var mı? > FT15 giriş yok + stok var -> uyarı, istek gönderilmez 20ms
+ ✓ specs/pages.test.jsx > BookDetail — KARAR TABLOSU: giriş yapılmış mı? x stok var mı? > FT16 giriş var + son kopya -> kiralanır, düğme OUT OF STOCK olur 19ms
+ ✓ specs/pages.test.jsx > BookDetail — KARAR TABLOSU: giriş yapılmış mı? x stok var mı? > FT17 stok yok -> düğme pasif 10ms
+ ✓ specs/app.test.jsx > App > FT30 kayıtlı token ile oturum geri yüklenir, Logout temizler 149ms
+ ✓ specs/app.test.jsx > App > FT31 süresi dolmuş token (401) temizlenir 29ms
+ ✓ specs/components.test.jsx > Header — KARAR TABLOSU: hangi rol hangi düğmeyi görür? > FT05 girişsiz 16ms
+ ✓ specs/components.test.jsx > Header — KARAR TABLOSU: hangi rol hangi düğmeyi görür? > FT05 user 11ms
+ ✓ specs/components.test.jsx > Header — KARAR TABLOSU: hangi rol hangi düğmeyi görür? > FT05 admin 6ms
+ ✓ specs/components.test.jsx > Header — KARAR TABLOSU: hangi rol hangi düğmeyi görür? > FT06 arama kutusundaki metin gönderilir 30ms
+ ✓ specs/components.test.jsx > Sidebar > FT07 yazar listesi büyük/küçük harf duyarsız süzülür 41ms
+ ✓ specs/pages.test.jsx > BookDetail — KARAR TABLOSU: giriş yapılmış mı? x stok var mı? > FT18 sunucu reddederse nedeni gösterilir, stok düşmez 17ms
+ ✓ specs/pages.test.jsx > Profile > FT19 aktif ve geçmiş kiralamalar ayrılır, gecikmiş olan kırmızı görünür 35ms
+ ✓ specs/pages.test.jsx > Profile > FT20 iade edilen kitap geçmişe taşınır 19ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT23 kabul: yıl 0 (alt sınır) 37ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT23 kabul: yıl bugün+10 (üst sınır) 47ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT23 kabul: resim tam 5 MB (üst sınır) 40ms
+ ✓ specs/app.test.jsx > App > FT32 kaydedilen adres sayfadan çıkıp dönünce de görünmeli [BUG-18] 136ms
+ ✓ specs/components.test.jsx > LoginModal > FT08 başarılı girişte token saklanır ve pencere kapanır 88ms
+ ✓ specs/components.test.jsx > LoginModal > FT09 hatalı girişte mesaj gösterilir, token saklanmaz 90ms
+ ✓ specs/app.test.jsx > App > FT33 yönetici /admin sayfasını yenileyince panelde kalmalı [BUG-19] 39ms
+ ✓ specs/app.test.jsx > App > FT34 logoya tıklayınca Top 10 bölümü görünmeli [BUG-20] 38ms
+ ✓ specs/pages.test.jsx > Profile > FT21 profil kaydedilir 71ms
+ ✓ specs/pages.test.jsx > Profile > FT22 Cancel kaydedilmemiş değişikliği geri almalı [BUG-17] 56ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT24 ret: ad yalnızca boşluk 43ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT24 ret: stok boş 39ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT24 ret: sayfa 0 33ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT24 ret: yıl boş 29ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT24 ret: yıl bugün+11 32ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT24 ret: resim yok 29ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT24 ret: resim değil (pdf) 29ms
+ ✓ specs/components.test.jsx > SignupModal > FT10 başarılı kayıt mesajı 101ms
+ ✓ specs/components.test.jsx > SignupModal > FT11 kayıtlı e-posta hatası kullanıcıya gösterilir 83ms
+ ✓ specs/components.test.jsx > SignupModal > FT12 "a@b" gibi e-postada (API 422) form ekranda kalmalı, sayfa çökmemeli [BUG-16] 66ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT24 ret: resim 5 MB + 1 bayt 27ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT25 yeni kitapta mevcut adet = stok gönderilir 30ms
+ ✓ specs/admin.test.jsx > Kitap ekleme formu > FT26 sayı alanına harf ve eksi yazılamaz 32ms
+ ✓ specs/admin.test.jsx > Panel > FT27 yönetici olmayan erişemez 1ms
+ ✓ specs/admin.test.jsx > Panel > FT28 istatistikler doğru hesaplanır (gecikmiş olan aktif sayılır, iade edilen sayılmaz) 3ms
+ ✓ specs/admin.test.jsx > Panel > FT29 silme onayı true -> 1 istek 24ms
+ ✓ specs/admin.test.jsx > Panel > FT29 silme onayı false -> 0 istek 19ms
+
+ Test Files  4 passed (4)
+      Tests  48 passed | 6 expected fail (54)
+   Start at  20:33:49
+   Duration  1.27s (transform 263ms, setup 352ms, import 409ms, tests 2.10s, environment 1.30s)
+
